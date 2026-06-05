@@ -1,0 +1,87 @@
+@import "tailwindcss";
+
+:root {
+  color-scheme: dark;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: #000;
+  color: #cccccc;
+  font-family:
+    ui-sans-serif,
+    system-ui,
+    -apple-system,
+    BlinkMacSystemFont,
+    "Segoe UI",
+    sans-serif;
+}
+
+::selection {
+  background: rgba(0, 145, 255, 0.45);
+}
+
+.panel {
+  background: #0b0b0b;
+  border: 1px solid #242424;
+  border-radius: 0;
+}
+
+.vscode-shell {
+  background: #000;
+  color: #cccccc;
+}
+
+.vscode-topbar {
+  height: 34px;
+  background: #000;
+  border-bottom: 1px solid #393939;
+}
+
+.vscode-sidebar {
+  background: #101010;
+  border-right: 1px solid #242424;
+}
+
+.vscode-activity {
+  background: #080808;
+  border-right: 1px solid #202020;
+}
+
+.vscode-title {
+  background: #181818;
+  border-bottom: 1px solid #2a2a2a;
+}
+
+.vscode-editor {
+  background: #0b0b0b;
+}
+
+.vscode-status {
+  background: #111;
+  border-top: 1px solid #2a2a2a;
+}
+
+.vscode-pill {
+  border: 1px solid #343434;
+  background: #141414;
+}
+
+.vscode-button {
+  border: 1px solid #3a3a3a;
+  background: #1a1a1a;
+}
+
+.vscode-button:hover {
+  background: #242424;
+}
+
+.vscode-button-active {
+  border-color: #0099ff;
+  background: #022b47;
+  color: #ffffff;
+}
